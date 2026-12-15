@@ -26,22 +26,32 @@ const skills: Skill[] = [
   { name: 'Spring Batch', category: 'Backend' },
   { name: 'Node.js', category: 'Backend' },
   { name: 'Express', category: 'Backend' },
+  { name: 'JPA / Hibernate', category: 'Backend' },
+  { name: 'GraphQL', category: 'Backend' },
 
   { name: 'PostgreSQL', category: 'Base de données' },
   { name: 'Redis', category: 'Base de données' },
+  { name: 'MySQL', category: 'Base de données' },
+  { name: 'MongoDB', category: 'Base de données' },
   { name: 'Firebase', category: 'Base de données' },
 
   { name: 'OAuth2', category: 'Sécurité' },
+  { name: 'OpenID Connect', category: 'Sécurité' },
+  { name: 'PKCE', category: 'Sécurité' },
+  { name: '2FA', category: 'Sécurité' },
   { name: 'JWT', category: 'Sécurité' },
   { name: 'Spring Security', category: 'Sécurité' },
 
   { name: 'Jest', category: 'Testing / QA' },
   { name: 'Cypress', category: 'Testing / QA' },
+  { name: 'JUnit', category: 'Testing / QA' },
   { name: 'Postman / Insomnia', category: 'Testing / QA' },
 
   { name: 'Docker', category: 'Cloud / Déploiement' },
+  { name: 'Jenkins', category: 'Cloud / Déploiement' },
+  { name: 'GitLab CI', category: 'Cloud / Déploiement' },
+  { name: 'SonarQube', category: 'Cloud / Déploiement' },
   { name: 'AWS', category: 'Cloud / Déploiement' },
-  { name: 'Kubernetes', category: 'Cloud / Déploiement' },
   { name: 'Netlify', category: 'Cloud / Déploiement' },
 
   { name: 'Git / GitHub & Gitlab', category: 'Outils' },
@@ -125,7 +135,7 @@ export function Skills() {
                 transition={{ duration: 0.3 }}
               >
                 <Award className="w-6 h-6 md:w-8 md:h-8 text-blue-600 mx-auto mb-2 md:mb-3" />
-                <h3 className="mb-1 text-xl md:text-2xl lg:text-3xl font-bold text-gray-900">3</h3>
+                <h3 className="mb-1 text-xl md:text-2xl lg:text-3xl font-bold text-gray-900">4</h3>
                 <p className="text-gray-600 text-xs md:text-sm">Ans d'Exp.</p>
               </motion.div>
             </ScrollReveal>

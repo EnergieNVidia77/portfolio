@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Rocket } from 'lucide-react';
+import { Linkedin, Mail, Rocket } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import img from '../assets/hero_img.jpg';
 
@@ -55,7 +55,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            Développeur Full Stack
+            Développeur Full Stack · Java / Spring Boot · React · Node.js
           </motion.h2>
           <motion.p
             className="text-gray-200 text-base md:text-lg mb-8 md:mb-12 max-w-2xl mx-auto px-4"
@@ -63,7 +63,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
           >
-           Développeur passionné, je suis motivé pour apprendre, évoluer et contribuer à des projets impactants, tout en livrant un code propre et maintenable.
+           4 ans chez IBM sur les applications de santé de l'AP-HP : SSO d'une dizaine d'applications, prise de rendez-vous 5 fois plus rapide, tests et CI/CD. Je cherche une équipe produit pour évoluer vers un rôle de lead technique.
           </motion.p>
 
           <motion.div
@@ -96,17 +96,6 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.7 }}
           >
-            <motion.a
-              href="https://github.com/EnergieNVidia77"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white hover:text-blue-400 transition-colors"
-              aria-label="GitHub"
-              whileHover={{ scale: 1.2 }}
-              whileTap={{ scale: 0.9 }}
-            >
-              <Github className="w-5 h-5 md:w-6 md:h-6" />
-            </motion.a>
             <motion.a
               href="https://www.linkedin.com/in/toufictalha/"
               target="_blank"

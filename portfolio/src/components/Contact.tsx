@@ -1,4 +1,4 @@
-import { Mail, Github, Linkedin, Loader2, CheckCircle2, XCircle } from 'lucide-react';
+import { Mail, Linkedin, Loader2, CheckCircle2, XCircle } from 'lucide-react';
 import { useState } from 'react';
 import ScrollReveal from './ScrollReveal';
 import { motion, AnimatePresence } from 'motion/react';
@@ -67,25 +67,10 @@ export function Contact() {
                     <div>
                       <p className="text-gray-800 mb-1 text-sm md:text-base">Email</p>
                       <a
-                        href="mailto:votre.email@example.com"
+                        href="mailto:toufictalhapro@gmail.com"
                         className="text-gray-600 hover:text-blue-600 transition-colors text-sm md:text-base break-all"
                       >
                         toufictalhapro@gmail.com
-                      </a>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3 md:gap-4">
-                    <Github className="w-5 h-5 md:w-6 md:h-6 text-blue-600 mt-1 flex-shrink-0" />
-                    <div>
-                      <p className="text-gray-800 mb-1 text-sm md:text-base">GitHub</p>
-                      <a
-                        href="https://github.com/EnergieNVidia77"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-gray-600 hover:text-blue-600 transition-colors text-sm md:text-base break-all"
-                      >
-                        github.com/EnergieNVidia77
                       </a>
                     </div>
                   </div>
