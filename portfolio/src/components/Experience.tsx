@@ -15,7 +15,7 @@ const experiences: Job[] = [
     period: 'Octobre 2023 - Présent',
     description: [
       'Client AP-HP, équipe Scrum de 12 personnes. Java 17, Spring Boot, React 19, Node.js, PostgreSQL.',
-      'Prise de rendez-vous qui remplace Doctolib (500+ demandes/jour) : refonte de la conception à mon initiative, temps de réponse divisé par 5.',
+      'Prise de rendez-vous en ligne des patients (500+ demandes/jour) : refonte de la conception à mon initiative, temps de réponse divisé par 5.',
       'SSO d’une dizaine d’applications (~100 000 utilisateurs) : lead sur PKCE et la rotation des refresh tokens, Token Exchange, migration FranceConnect v2.',
       'Front React : refonte du portail patients Mon AP-HP (accessibilité mobile, 500 lignes dupliquées supprimées) et messagerie d’un outil interne utilisé par ~20 000 agents.',
       'Application de gestion des plaintes patients conçue et livrée seul, de zéro : React, Node.js/Express, PostgreSQL via Sequelize, authentification avec PassportJS.',
