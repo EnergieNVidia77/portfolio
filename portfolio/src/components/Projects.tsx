@@ -39,6 +39,13 @@ const projects: Project[] = [
     tags: ['React', 'NodeJS', 'Sequelize', 'MUI'],
     link: null,
    },
+  {
+    title: 'Lab multi-agents IA',
+    description:
+      'Projet personnel – Moteur d’agents écrit sans framework : boucle ReAct, agent planificateur qui découpe une demande et crée des agents spécialisés, registre de tools. Intégration du protocole MCP en cours, avec des LLM locaux via Ollama.',
+    tags: ['TypeScript', 'Next.js', 'MCP', 'Ollama'],
+    link: null,
+  },
 ];
 
 
@@ -51,7 +58,7 @@ export function Projects() {
             <Code className="w-10 h-10 md:w-12 md:h-12 text-blue-600 mx-auto mb-3 md:mb-4" />
             <h2 className="mb-3 md:mb-4 text-2xl md:text-3xl lg:text-4xl">Projets Réalisés</h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm md:text-base px-4">
-              Une sélection de projets qui démontrent mes compétences et ma passion pour créer des solutions numériques impactantes.
+              Les applications sur lesquelles j’ai travaillé pour l’AP-HP, et mon projet personnel autour des agents IA.
             </p>
           </ScrollReveal>
 
